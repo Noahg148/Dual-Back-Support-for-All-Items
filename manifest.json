@@ -1,107 +1,93 @@
 {
-	"version": "4.4.0",
 	"id": "Noahg148.DualBackSupport",
 	"name": "Dual Back Support for All Items (Dual Wielding)",
 	"description": "Adds dual back support to large items.",
 	"authors": ["Noahg148"],
-	"frameworkVersion": "2.0.0",
-	"updateCheck": "https://raw.githubusercontent.com/Noahg148/Hitman-3-Mod-Updater/refs/heads/main/DualBackSupport-updater.json",
-	"contentFolders": [
-        "katanas"
-    ],
-    "options": [
+	"version": "4.4.0",
+	"frameworkVersion": "3.0.2",
+	"url": "https://nexusmods.com/hitman3/mods/1109",
+	"conditions": { "supportedGames": ["h3"] },
+	"data": { "contentFolders": ["katanas"] },
+	"options": [
 		{
-			"name": "Large Firearms" ,
-            "tooltip": "Dual back support for large firearms.",
-			"type": "checkbox",
-            "enabledByDefault": true,
-			"contentFolders": [
-				"firearms"
-			]
+			"id": "change-this-to-something-else-6c6c8c15008ac1c7",
+			"type": "boolean",
+			"name": "Large Firearms",
+			"description": "Dual back support for large firearms.",
+			"defaultValue": true,
+			"data": { "contentFolders": ["firearms"] }
 		},
 		{
-			"name": "Large Melee Items" ,
-            "tooltip": "Dual back support for large, non-lethal melee items.",
-			"type": "checkbox",
-            "enabledByDefault": true,
-			"contentFolders": [
-				"melee_items"
-			]
+			"id": "change-this-to-something-else-85568026ff5fc0fc",
+			"type": "boolean",
+			"name": "Large Melee Items",
+			"description": "Dual back support for large, non-lethal melee items.",
+			"defaultValue": true,
+			"data": { "contentFolders": ["melee_items"] }
 		},
 		{
-			"name": "Powerchord-A Guitar" ,
-            "tooltip": "The Powerchord-A Guitar is the only melee item with back support by default, this option adds dual back support.",
-			"type": "checkbox",
-            "enabledByDefault": true,
-			"contentFolders": [
-				"rockstar_guitar"
-			]
+			"id": "change-this-to-something-else-792853fc65d0dc2",
+			"type": "boolean",
+			"name": "Powerchord-A Guitar",
+			"description": "The Powerchord-A Guitar is the only melee item with back support by default, this option adds dual back support.",
+			"defaultValue": true,
+			"data": { "contentFolders": ["rockstar_guitar"] }
 		},
 		{
-			"name": "Large Melee Weapons" ,
-            "tooltip": "Dual back support for large, lethal melee weapons.",
-			"type": "checkbox",
-            "enabledByDefault": true,
-			"contentFolders": [
-				"melee_weapons"
-			]
+			"id": "change-this-to-something-else-be740e9d57d46e59",
+			"type": "boolean",
+			"name": "Large Melee Weapons",
+			"description": "Dual back support for large, lethal melee weapons.",
+			"defaultValue": true,
+			"data": { "contentFolders": ["melee_weapons"] }
 		},
 		{
-			"name": "Mace" ,
-            "tooltip": "Dual back support for the mace. This option is incompatible with the Project Mrtnifiquation - Armory Module mod.",
-			"type": "checkbox",
-            "enabledByDefault": true,
-			"contentFolders": [
-				"mace"
-			]
+			"id": "change-this-to-something-else-6b5c435f62a1118e",
+			"type": "boolean",
+			"name": "Mace",
+			"description": "Dual back support for the mace. This option is incompatible with the Project Mrtnifiquation - Armory Module mod.",
+			"defaultValue": true,
+			"data": { "contentFolders": ["mace"] }
 		},
 		{
-			"name": "Machete" ,
-            "tooltip": "Dual back support for the regular machete. This option is incompatible with the Project Mrtnifiquation - Armory Module mod.",
-			"type": "checkbox",
-            "enabledByDefault": true,
-			"contentFolders": [
-				"machete"
-			]
+			"id": "change-this-to-something-else-a88a629bb172717f",
+			"type": "boolean",
+			"name": "Machete",
+			"description": "Dual back support for the regular machete. This option is incompatible with the Project Mrtnifiquation - Armory Module mod.",
+			"defaultValue": true,
+			"data": { "contentFolders": ["machete"] }
 		},
 		{
-			"name": "Fire Extinguisher" ,
-            "tooltip": "Dual back support for the fire extinguisher.",
-			"type": "checkbox",
-            "enabledByDefault": true,
-			"contentFolders": [
-				"fire_extinguisher"
-			]
+			"id": "change-this-to-something-else-b532d2d9311a2c4c",
+			"type": "boolean",
+			"name": "Fire Extinguisher",
+			"description": "Dual back support for the fire extinguisher.",
+			"defaultValue": true,
+			"data": { "contentFolders": ["fire_extinguisher"] }
 		},
 		{
-			"name": "Propane Flask" ,
-            "tooltip": "Dual back support for the propane flask.",
-			"type": "checkbox",
-            "enabledByDefault": true,
-			"contentFolders": [
-				"propane_flask"
-			]
+			"id": "change-this-to-something-else-5a48d4e698a9ca23",
+			"type": "boolean",
+			"name": "Propane Flask",
+			"description": "Dual back support for the propane flask.",
+			"defaultValue": true,
+			"data": { "contentFolders": ["propane_flask"] }
 		},
 		{
-			"name": "Car Battery" ,
-            "tooltip": "Dual back support for the car battery.",
-			"type": "checkbox",
-            "enabledByDefault": true,
-			"contentFolders": [
-				"car_battery"
-			]
+			"id": "change-this-to-something-else-f04a0016fc9d6107",
+			"type": "boolean",
+			"name": "Car Battery",
+			"description": "Dual back support for the car battery.",
+			"defaultValue": true,
+			"data": { "contentFolders": ["car_battery"] }
 		},
 		{
-			"name": "Canisters" ,
-            "tooltip": "Dual back support for the water canister and oil canister.",
-			"type": "checkbox",
-            "enabledByDefault": true,
-			"contentFolders": [
-				"canisters"
-			]
+			"id": "change-this-to-something-else-4f8296bc965d4a12",
+			"type": "boolean",
+			"name": "Canisters",
+			"description": "Dual back support for the water canister and oil canister.",
+			"defaultValue": true,
+			"data": { "contentFolders": ["canisters"] }
 		}
 	]
-
 }
-
-
