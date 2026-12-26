@@ -3,7 +3,7 @@
 	"name": "Dual Back Support for All Items (Dual Wielding)",
 	"description": "Adds dual back support to large items.",
 	"authors": ["Noahg148"],
-	"version": "4.4.0",
+	"version": "4.4.1",
 	"frameworkVersion": "3.0.2",
 	"url": "https://nexusmods.com/hitman3/mods/1109",
 	"conditions": { "supportedGames": ["h3"] },
