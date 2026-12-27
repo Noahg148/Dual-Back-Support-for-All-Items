@@ -3,14 +3,14 @@
 	"name": "Dual Back Support for All Items (Dual Wielding)",
 	"description": "Adds dual back support to large items.",
 	"authors": ["Noahg148"],
-	"version": "4.4.1",
+	"version": "4.4.2",
 	"frameworkVersion": "3.0.2",
 	"url": "https://nexusmods.com/hitman3/mods/1109",
 	"conditions": { "supportedGames": ["h3"] },
 	"data": { "contentFolders": ["katanas"] },
 	"options": [
 		{
-			"id": "change-this-to-something-else-6c6c8c15008ac1c7",
+			"id": "large-firearms",
 			"type": "boolean",
 			"name": "Large Firearms",
 			"description": "Dual back support for large firearms.",
@@ -18,7 +18,7 @@
 			"data": { "contentFolders": ["firearms"] }
 		},
 		{
-			"id": "change-this-to-something-else-85568026ff5fc0fc",
+			"id": "large-melee-items",
 			"type": "boolean",
 			"name": "Large Melee Items",
 			"description": "Dual back support for large, non-lethal melee items.",
@@ -26,7 +26,7 @@
 			"data": { "contentFolders": ["melee_items"] }
 		},
 		{
-			"id": "change-this-to-something-else-792853fc65d0dc2",
+			"id": "powerchord-a-guitar",
 			"type": "boolean",
 			"name": "Powerchord-A Guitar",
 			"description": "The Powerchord-A Guitar is the only melee item with back support by default, this option adds dual back support.",
@@ -34,7 +34,7 @@
 			"data": { "contentFolders": ["rockstar_guitar"] }
 		},
 		{
-			"id": "change-this-to-something-else-be740e9d57d46e59",
+			"id": "large-melee-weapons",
 			"type": "boolean",
 			"name": "Large Melee Weapons",
 			"description": "Dual back support for large, lethal melee weapons.",
@@ -42,7 +42,7 @@
 			"data": { "contentFolders": ["melee_weapons"] }
 		},
 		{
-			"id": "change-this-to-something-else-6b5c435f62a1118e",
+			"id": "mace",
 			"type": "boolean",
 			"name": "Mace",
 			"description": "Dual back support for the mace. This option is incompatible with the Project Mrtnifiquation - Armory Module mod.",
@@ -50,7 +50,7 @@
 			"data": { "contentFolders": ["mace"] }
 		},
 		{
-			"id": "change-this-to-something-else-a88a629bb172717f",
+			"id": "machete",
 			"type": "boolean",
 			"name": "Machete",
 			"description": "Dual back support for the regular machete. This option is incompatible with the Project Mrtnifiquation - Armory Module mod.",
@@ -58,7 +58,7 @@
 			"data": { "contentFolders": ["machete"] }
 		},
 		{
-			"id": "change-this-to-something-else-b532d2d9311a2c4c",
+			"id": "fire-extinguisher",
 			"type": "boolean",
 			"name": "Fire Extinguisher",
 			"description": "Dual back support for the fire extinguisher.",
@@ -66,7 +66,7 @@
 			"data": { "contentFolders": ["fire_extinguisher"] }
 		},
 		{
-			"id": "change-this-to-something-else-5a48d4e698a9ca23",
+			"id": "propane-flask",
 			"type": "boolean",
 			"name": "Propane Flask",
 			"description": "Dual back support for the propane flask.",
@@ -74,7 +74,7 @@
 			"data": { "contentFolders": ["propane_flask"] }
 		},
 		{
-			"id": "change-this-to-something-else-f04a0016fc9d6107",
+			"id": "car-battery",
 			"type": "boolean",
 			"name": "Car Battery",
 			"description": "Dual back support for the car battery.",
@@ -82,7 +82,7 @@
 			"data": { "contentFolders": ["car_battery"] }
 		},
 		{
-			"id": "change-this-to-something-else-4f8296bc965d4a12",
+			"id": "canisters",
 			"type": "boolean",
 			"name": "Canisters",
 			"description": "Dual back support for the water canister and oil canister.",
